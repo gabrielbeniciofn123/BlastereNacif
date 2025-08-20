@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Blaster & Nacif Sociedade de Advogados</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .form-success {
+      color: #5cb85c;
+      font-size: clamp(0.75rem, 1.5vw, 0.85rem);
+      margin-top: 0.75rem;
+      text-align: center;
+      background: rgba(212, 163, 115, 0.1);
+      padding: 0.5rem;
+      border-radius: 0.25rem;
+      border: 1px solid #d4a373;
+      display: none;
+      animation: fadeIn 0.5s ease-in-out;
+    }
+    @keyframes fadeIn {
+      0% { opacity: 0; transform: translateY(-10px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    .mobile-saiba-mais {
+      display: none;
+      padding: .625rem 1.25rem;
+      background: #d4a373;
+      color: #fff;
+      text-decoration: none;
+      font: 600 clamp(.75rem, 1vw, .875rem) Montserrat;
+      border-radius: .3125rem;
+      border: 1px solid #b88a5c;
+      transition: background .3s, transform .2s, color .3s;
+      text-align: center;
+      width: auto;
+      margin-top: .625rem;
+    }
+    .mobile-saiba-mais:hover {
+      background: #b88a5c;
+      color: #fff;
+      transform: translateY(-.125rem);
+    }
+    .office-images img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @media (min-width: 769px) {
+      .office-carousel {
+        max-width: 1200px;
+        height: 600px;
+        margin: 0 auto;
+      }
+      .office-images {
+        width: 100%;
+        height: 100%;
+      }
+      .office-images img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+    }
+    @media (max-width: 768px) {
+      .mobile-saiba-mais {
+        display: inline-block;
+      }
+      .professional-card .overlay {
+        display: none;
+      }
+      .history-mobile-content {
+        width: 80vw;
+        max-width: 600px;
+      }
+    }
+    @media (max-width: 480px) {
+      .mobile-saiba-mais {
+        display: inline-block;
+        font-size: clamp(.7rem, 1.5vw, .8rem);
+        padding: .5rem 1rem;
+      }
+      .history-mobile-content {
+        width: 80vw;
+        max-width: 600px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="menu-container">
+    <div class="menu-icon" onclick="toggleMenu()" aria-label="Abrir menu de navegação">☰</div>
+    <div class="menu-links" id="menu">
+      <a href="#home">Home</a>  
+      <a href="#atuacao">Área de Atuação</a>
+      <a href="#escritorio">Sócias Fundadoras</a>
+      <a href="#historia">Nossa História</a>
+      <a href="#proposito">Propósito</a>
+      <a href="#sobre">Institucional</a>
+      <a href="#contato">Contato</a>
+    </div>
+  </div>
+
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <div class="logo blaster-nacif">
+        Blaster & Nacif
+        <span>Sociedade de Advogados</span>
+      </div>
+      <h2>Advocacia Trabalhista Especializada</h2>
+      <p>Defesa de direitos bancários com foco em resultados e excelência jurídica.</p>
+      <a href="#contato" class="cta-button" aria-label="Fale com um advogado">Fale com um Advogado</a>
+    </div>
+  </section>
+
+  <section class="practice-area" id="atuacao">
+    <div class="practice-content">
+      <h2>Nossa Área de Atuação</h2>
+      <p>O<span class="blaster-nacif"> Blaster & Nacif Sociedade de Advogados</span> nasceu em Belo Horizonte/MG, com um propósito claro: defender com excelência os direitos dos trabalhadores bancários em todo o Brasil.</p>
+      <p>Com sede na Avenida Raja Gabáglia, 2.000, sl. 705, Torre 2 – Estoril, nosso escritório oferece atuação nacional, combinando ética e resultado em cada causa.</p>
+      <p>Mais do que experiência, temos resultados concretos, reflexo de um trabalho técnico, estratégico e profundamente comprometido com a realidade de quem vive (ou viveu) a rotina bancária.</p>
+      <p>Se você é (ou foi) funcionário de banco e sente que seus direitos foram ignorados, nós estamos aqui para ouvir, acolher e agir.</p>
+      <p>O banco tem estrutura, você precisa de estratégia. E nós temos as duas.</p>
+      <p><span class="blaster-nacif">Blaster & Nacif</span> – Excelência jurídica a favor de quem faz o sistema funcionar: você, bancário.</p>
+    </div>
+    <div class="practice-logo">
+      <img src="assets/logo.png" alt="Blaster & Nacif Logo">
+      <h3 class="blaster-nacif">Blaster & Nacif <br>Sociedade de Advogados</h3>
+    </div>
+  </section>
+
+  <section class="office-section" id="escritorio">
+    <div class="office-line"></div>
+    <h2 class="office-title">Blaster & Nacif</h2>
+    <div class="office-carousel">
+      <div class="office-images">
+        <img src="assets/paula e nagilawhats.jpg" alt="Escritório 1" class="active">
+        <img src="assets/paul&NAGILA-img3.jpg" alt="Escritório 3">
+        <img src="assets/paula e nagil.jpg" alt="Escritório 4">
+        <img src="assets/nagil-image.jpg" alt="Escritório 5">
+        <img src="assets/pAULA.jpg" alt="Escritório 6">
+      </div>
+      <div class="carousel-controls">
+        <button class="prev" aria-label="Imagem anterior">❮</button>
+        <button class="next" aria-label="Próxima imagem">❯</button>
+      </div>
+    </div>
+    <div class="thumbnails">
+      <img src="assets/paula e nagilawhats.jpg" alt="Thumbnail Escritório 1" class="thumbnail active" data-index="0">
+      <img src="assets/paul&NAGILA-img3.jpg" alt="Thumbnail Escritório 3" class="thumbnail" data-index="2">
+      <img src="assets/paula e nagil.jpg" alt="Thumbnail Escritório 4" class="thumbnail" data-index="3">
+      <img src="assets/nagil-image.jpg" alt="Thumbnail Escritório 5" class="thumbnail" data-index="4">
+      <img src="assets/pAULA.jpg" alt="Thumbnail Escritório 6" class="thumbnail" data-index="5">
+    </div>
+  </section>
+
+  <section class="professionals-section" id="equipe">
+    <div class="team-line top-line"></div>
+    <h2>Quem está por trás da nossa excelência jurídica</h2>
+    <div class="professionals-grid">
+      <div class="professional-card">
+        <div class="image-container">
+          <img src="assets/paulafundadora.jpg" alt="Dra. Paula Blaster Lopes">
+        </div>
+        <div class="overlay">
+          <span class="name">Dra. Paula Blaster Lopes</span>
+          <span class="specialty">Especialista em Direitos Bancários</span>
+          <a href="profile.html?name=paula" class="action-button" aria-label="Saiba mais sobre Dra. Paula Blaster Lopes">Saiba Mais</a>
+        </div>
+        <h3>Dra. Paula Blaster Lopes</h3>
+        <p>Sócia Fundadora</p>
+        <a href="profile.html?name=paula" class="mobile-saiba-mais" aria-label="Saiba mais sobre Dra. Paula Blaster Lopes">Saiba Mais</a>
+      </div>
+      <div class="professional-card">
+        <div class="image-container">
+          <img src="assets/nagiliafundadora.jpg" alt="Dra. Nagila Nacif Miranda Guimarães">
+        </div>
+        <div class="overlay">
+          <span class="name">Dra. Nagila Nacif Miranda Guimarães</span>
+          <span class="specialty">Especialista em Direito Trabalhista</span>
+          <a href="profile.html?name=nagila" class="action-button" aria-label="Saiba mais sobre Dra. Nagila Nacif Miranda Guimarães">Saiba Mais</a>
+        </div>
+        <h3>Dra. Nagila Nacif Miranda Guimarães</h3>
+        <p>Sócia Fundadora</p>
+        <a href="profile.html?name=nagila" class="mobile-saiba-mais" aria-label="Saiba mais sobre Dra. Nagila Nacif Miranda Guimarães">Saiba Mais</a>
+      </div>
+    </div>
+    <div class="team-line top-line"></div>
+  </section>
+
+  <section class="history-section" id="historia">
+    <div class="history-content">
+      <h2>Nossa História</h2>
+      <p>O <span class="blaster-nacif">Blaster & Nacif</span> nasceu da união de duas mulheres com trajetórias diferentes, mas movidas pela mesma sede de justiça.</p>
+      <p>A amizade entre Paula Blaster e Nágila Nacif começou ainda na infância — uma conexão de alma que atravessou o tempo, os caminhos profissionais e, principalmente, as dores compartilhadas de mulheres fortes que não se calaram diante da injustiça.</p>
+      <p>Dra. Paula, marcada desde cedo pelas dificuldades vividas por sua mãe como trabalhadora, escolheu o Direito como ferramenta de transformação. Depois de um início de carreira jurídica em grandes instituições bancárias, percebeu que seu lugar não era ali. A frieza dos bastidores e o esquecimento da dignidade humana a fizeram reencontrar sua missão: advogar não por quem oprime, mas por quem precisa ser reparado.</p>
+      <p>Dra. Nágila, por sua vez, viveu por dentro o sistema bancário. Atuou por mais de 10 anos em uma grande instituição financeira — até que a realidade bateu forte: sofreu um assalto à mão armada dentro de uma agência. Essa experiência a fez romper com o ciclo do adoecimento e do medo, e decidir que sua nova missão seria lutar por aqueles que, como ela, deram tudo ao banco… e foram devolvidos ao mundo com traumas, silenciosamente.</p>
+      <p>Quando se reencontraram, já advogando com firmeza e verdade, ficou claro: não era apenas amizade — era propósito compartilhado. E ele precisava ter nome, endereço e força: assim nasceu o <span class="blaster-nacif">Blaster & Nacif Sociedade de Advogados</span>.</p>
+      <p>Um escritório criado por duas mulheres que conhecem os bastidores — e que escolheram estar do lado certo da história: o lado de quem foi calado por metas abusivas, pelo medo, pelas inúmeras horas extras trabalhadas, pelas discrepâncias salariais, pelos traumas, pela invisibilidade.</p>
+      <p>Aqui, não há processos. Há pessoas.<br>
+      Aqui, não há promessas genéricas. Há escuta, técnica e reparação real.<br>
+      Aqui, o bancário encontra mais do que advogadas — encontra voz.</p>
+      <p>Nossa história é feita por quem decidiu não se calar — nem por dentro, nem por fora do tribunal.</p>
+      <div class="history-buttons" style="display: flex; justify-content: center; gap: clamp(1rem, 2vw, 1.5rem); margin-top: 2rem;">
+        <a href="trajetoria.html?name=paula" class="cta-button" style="background: linear-gradient(to right, #d4a373, #b88a5c); font-family: 'Cinzel', serif; text-transform: uppercase; padding: 1rem 2rem; box-shadow: 0 0.25rem 0.5rem rgba(0, 0, 0, 0.2); animation: pulse 2s infinite;" aria-label="Trajetória de Dra. Paula">Trajetória de Dra. Paula</a>
+        <a href="trajetoria.html?name=nagila" class="cta-button" style="background: linear-gradient(to right, #d4a373, #b88a5c); font-family: 'Cinzel', serif; text-transform: uppercase; padding: 1rem 2rem; box-shadow: 0 0.25rem 0.5rem rgba(0, 0, 0, 0.2); animation: pulse 2s infinite;" aria-label="Trajetória de Dra. Nágila">Trajetória de Dra. Nágila</a>
+      </div>
+    </div>
+    <div class="history-mobile-overlay" id="historyOverlay">
+      <div class="history-mobile-content">
+        <button class="close-history" onclick="closeHistory()" aria-label="Fechar história">×</button>
+        <h2>Nossa História</h2>
+        <p>O <span class="blaster-nacif">Blaster & Nacif</span> nasceu da união de duas mulheres com trajetórias diferentes, mas movidas pela mesma sede de justiça.</p>
+        <p>A amizade entre Paula Blaster e Nágila Nacif começou ainda na infância — uma conexão de alma que atravessou o tempo, os caminhos profissionais e, principalmente, as dores compartilhadas de mulheres fortes que não se calaram diante da injustiça.</p>
+        <p>Dra. Paula, marcada desde cedo pelas dificuldades vividas por sua mãe como trabalhadora, escolheu o Direito como ferramenta de transformação. Depois de um início de carreira jurídica em grandes instituições bancárias, percebeu que seu lugar não era ali. A frieza dos bastidores e o esquecimento da dignidade humana a fizeram reencontrar sua missão: advogar não por quem oprime, mas por quem precisa ser reparado.</p>
+        <p>Dra. Nágila, por sua vez, viveu por dentro o sistema bancário. Atuou por mais de 10 anos em uma grande instituição financeira — até que a realidade bateu forte: sofreu um assalto à mão armada dentro de uma agência. Essa experiência a fez romper com o ciclo do adoecimento e do medo, e decidir que sua nova missão seria lutar por aqueles que, como ela, deram tudo ao banco… e foram devolvidos ao mundo com traumas, silenciosamente.</p>
+        <p>Quando se reencontraram, já advogando com firmeza e verdade, ficou claro: não era apenas amizade — era propósito compartilhado. E ele precisava ter nome, endereço e força: assim nasceu o <span class="blaster-nacif">Blaster & Nacif Sociedade de Advogados</span>.</p>
+        <p>Um escritório criado por duas mulheres que conhecem os bastidores — e que escolheram estar do lado certo da história: o lado de quem foi calado por metas abusivas, pelo medo, pelas inúmeras horas extras trabalhadas, pelas discrepâncias salariais, pelos traumas, pela invisibilidade.</p>
+        <p>Aqui, não há processos. Há pessoas.<br>
+        Aqui, não há promessas genéricas. Há escuta, técnica e reparação real.<br>
+        Aqui, o bancário encontra mais do que advogadas — encontra voz.</p>
+        <p>Nossa história é feita por quem decidiu não se calar — nem por dentro, nem por fora do tribunal.</p>
+        <div class="history-buttons" style="display: flex; justify-content: center; gap: clamp(1rem, 2vw, 1.5rem); margin-top: 2rem; margin-bottom: 2rem;"> 
+          <a href="trajetoria.html?name=paula" class="cta-button" style="background: linear-gradient(to right, #d4a373, #b88a5c); font-family: 'Cinzel', serif; text-transform: uppercase; padding: 1rem 2rem; color: #fff; font-weight: bold; text-align: center; box-shadow: 0 0.25rem 0.5rem rgba(0, 0, 0, 0.2); animation: pulse 2s infinite; border-radius: 8px; text-decoration: none;">Trajetória de Dra. Paula</a>
+          <a href="trajetoria.html?name=nagila" class="cta-button" style="background: linear-gradient(to right, #d4a373, #b88a5c); font-family: 'Cinzel', serif; text-transform: uppercase; padding: 1rem 2rem; color: #fff; font-weight: bold; text-align: center; box-shadow: 0 0.25rem 0.5rem rgba(0, 0, 0, 0.2); animation: pulse 2s infinite; border-radius: 8px; text-decoration: none;">Trajetória de Dra. Nágila</a>
+        </div>
+      </div>
+    </div>
+    <button class="history-mobile-button" onclick="openHistory()" aria-label="Ver História">Ver História</button>
+  </section>
+
+  <section class="purpose-section" id="proposito">
+    <h2>Nosso Propósito</h2>
+    <p class="purpose-highlight">Transformando vidas através da justiça trabalhista</p>
+    <h3>Missão</h3>
+    <p>Empoderar bancários em todo o Brasil com uma defesa jurídica técnica, estratégica e profundamente humana, garantindo que cada trabalhador tenha seus direitos respeitados e sua dignidade restaurada. Nosso compromisso é ser a ponte entre a luta diária dos bancários e a justiça que eles merecem, com excelência e resultados concretos.</p>
+    <h3>Visão</h3>
+    <p>Tornar-se a referência nacional em advocacia trabalhista para bancários, sendo reconhecido como um farol de esperança e transformação, onde cada causa é tratada com paixão, precisão e compromisso com a justiça social.</p>
+    <h3>Valores</h3>
+    <ul>
+      <li><strong>Excelência Jurídica:</strong> Entregamos soluções robustas, embasadas nas mais recentes normas e jurisprudências, com um olhar estratégico para cada caso.</li>
+      <li><strong>Compromisso:</strong> Entregamos um serviço de excelência, com absoluta pessoalidade e acompanhamento processual premium.</li>
+      <li><strong>Ética e Transparência:</strong> Cada cliente é tratado com respeito, clareza e honestidade, porque confiança é a base do nosso trabalho.</li>
+      <li><strong>Escuta e Acolhimento:</strong> Ouvimos cada história com atenção, porque por trás de cada processo há uma pessoa com sonhos e lutas.</li>
+      <li><strong>Coragem e Estratégia:</strong> Enfrentamos gigantes financeiros com inteligência jurídica, coragem e determinação incansável.</li>
+      <li><strong>Impacto Social:</strong> Acreditamos que cada vitória no tribunal é um passo para um mercado de trabalho mais justo e humano.</li>
+    </ul>
+  </section>
+
+  <section class="about-section" id="sobre">
+    <div class="video-modal" id="videoModal">
+      <div class="video-container">
+        <iframe id="youtubeVideo" src="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        <button class="close-video" onclick="closeVideo()" aria-label="Fechar vídeo">×</button>
+      </div>
+    </div>
+    <div class="about-content">
+      <h2>Institucional</h2>
+      <p>O escritório <span class="blaster-nacif">Blaster & Nacif Sociedade de Advogados</span>, com CNPJ 22.589.474/0001-53, foi fundado na cidade de Belo Horizonte/MG e possui atuação em todo o Brasil, tendo como sua atividade preponderante a prestação de serviços advocatícios (CNAE 69.11.7-01).</p>
+      <p>A sede do escritório fica localizada na Avenida Raja Gabáglia, 2.000, sl. 705, Torre 2, Estoril, Belo Horizonte/MG, CEP 30.494-170. Seu foco principal consiste na prestação de serviços de excelência jurídica.</p>
+      <button class="play-button" onclick="openVideo('https://youtu.be/mcaguluJuEQ?si=PkMnMGnszuq0lISk')" aria-label="Assistir ao vídeo institucional"><i class="fas fa-play"></i> Assistir ao Vídeo</button>
+    </div>
+  </section>
+
+  <section class="contact-header">
+    <h2>Entre em Contato com Nosso Escritório</h2>
+    <p>Precisa de assistência jurídica? Estamos aqui para ajudar!</p>
+    <a href="#contato" class="cta-button" aria-label="Falar com um advogado">Falar com Advogado</a>
+    <a href="https://w.app/lawycj" class="whatsapp-button" target="_blank" aria-label="Fale conosco pelo WhatsApp">Fale Conosco Agora <i class="fab fa-whatsapp"></i></a>
+  </section>
+
+  <section class="contact-section" id="contato">
+    <div class="contact-left">
+      <div class="form-area">
+        <h2>Quer receber a ligação de um especialista?</h2>
+        <form id="contact-form">
+          <label for="name">Nome</label>
+          <input type="text" id="name" name="name" placeholder="Digite seu nome" required aria-label="Nome completo" aria-describedby="name-error">
+          <span class="form-error" id="name-error">Por favor, insira um nome válido (apenas letras).</span>
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" placeholder="Digite seu e-mail (opcional)" aria-label="Endereço de e-mail" aria-describedby="email-error">
+          <span class="form-error" id="email-error">Por favor, insira um e-mail válido.</span>
+          <label for="phone">Número (com DDD)</label>
+          <input type="tel" id="phone" name="phone" placeholder="(XX) 9XXXX-XXXX" required aria-label="Número de telefone com DDD" aria-describedby="phone-error">
+          <span class="form-error" id="phone-error">Por favor, insira um número válido (ex: (31) 99999-9999).</span>
+          <label for="area">Área de Atuação</label>
+          <select id="area" name="area" required aria-label="Selecionar área de atuação" aria-describedby="area-error">
+            <option value="">Selecione a área que precisa de ajuda</option>
+            <option value="trabalhista">Direito Trabalhista</option>
+            <option value="bancario">Direitos Bancários</option>
+          </select>
+          <span class="form-error" id="area-error">Por favor, selecione uma área.</span>
+          
+          <button type="submit" aria-label="Enviar formulário de contato">Solicitar Contato</button>
+          <div class="form-success" id="form-success"></div>
+          <div class="form-error" id="form-server-error"></div>
+        </form>
+      </div>
+    </div>
+
+    <div class="info-area">
+      <img src="assets/logo.png" alt="Blaster & Nacif Sociedade de Advogados">
+      <h3 class="blaster-nacif">Blaster & Nacif Sociedade de Advogados</h3>
+      <p class="blaster-nacif">Advocacia Trabalhista Especializada na defesa de direitos bancários.</p>
+      <div class="contact-info">
+        <p><i class="fas fa-envelope"></i> <a href="mailto:advocacia@blasterenacif.com.br">advocacia@blasterenacif.com.br</a></p>
+        <p><i class="fas fa-phone-alt"></i> <a href="tel:+553136437346">(31) 3643-7346</a></p>
+        <p><i class="fas fa-map-marker-alt"></i> Av. Raja Gabaglia, 2000, Sala 705, Alpes, Belo Horizonte - MG</p>
+        <p><i class="fas fa-map"></i> <a href="https://www.google.com/maps/search/?api=1&query=Avenida+Raja+Gabaglia+2000,+Belo+Horizonte,+MG" target="_blank">Procurar no Google Maps</a></p>
+      </div>
+    </div>
+  </section>
+  <section class="location-section">
+    <h2>Localização</h2>
+    <p>Av. Raja Gabaglia, 2000, Sala 705, Estoril, Belo Horizonte - MG, 30.494-170</p>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3751.2298795084056!2d-43.96476628505803!3d-19.925093986606567!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xa699b1a7b1b1b1%3A0x1b1b1b1b1b1b1b1b!2sAv.%20Raja%20Gabaglia%2C%202000%2C%20Belo%20Horizonte%20-%20MG%2C%2030494-170%2C%20Brazil!5e0!3m2!1sen!2sus!4v1635781234567!5m2!1sen!2sus" allowfullscreen="" loading="lazy"></iframe>
+  </section>
+
+  <footer>
+    <p class="blaster-nacif">Blaster & Nacif Sociedade de Advogados - CNPJ 22.589.474/0001-53</p>
+    <div class="redes-sociais">
+      <a href="https://www.facebook.com/profile.php?id=100092505772904" target="_blank" aria-label="Facebook do Blaster & Nacif"><i class="fab fa-facebook-f"></i></a>
+      <a href="https://instagram.com/blasterenacif" target="_blank" aria-label="Instagram do Blaster & Nacif"><i class="fab fa-instagram"></i></a>
+      <a href="https://www.linkedin.com/in/paula-blaster-lopes-03617123/" target="_blank" aria-label="LinkedIn do Blaster & Nacif"><i class="fab fa-linkedin-in"></i></a>
+      <a href="https://w.app/lawycj" target="_blank" aria-label="WhatsApp do Blaster & Nacif"><i class="fab fa-whatsapp"></i></a>
+    </div>
+    <p>© 2025 Blaster & Nacif Sociedade de Advogados. Todos os direitos reservados.</p>
+  </footer>
+
+  <div class="whatsapp-float">
+    <a href="https://w.app/lawycj" target="_blank" aria-label="Fale conosco pelo WhatsApp">
+      <i class="fab fa-whatsapp"></i>
+    </a>
+  </div>
+
+  <script>
+  // Ensure DOM is fully loaded before running scripts
+  document.addEventListener('DOMContentLoaded', () => {
+    // ====== CONFIGURAÇÃO DO ENDPOINT ======
+    const API_URL = 'http://localhost:3001/contacts';
+
+    // Header Menu Toggle Functionality
+    function toggleMenu() {
+      const menu = document.getElementById('menu');
+      const menuIcon = document.querySelector('.menu-icon');
+
+      if (menu && menuIcon) {
+        menu.classList.toggle('active');
+        menuIcon.classList.toggle('active');
+      }
+    }
+
+    // Expose toggleMenu to global scope for onclick attribute
+    window.toggleMenu = toggleMenu;
+
+    // Close menu when clicking outside
+    document.addEventListener('click', (e) => {
+      const menu = document.getElementById('menu');
+      const menuIcon = document.querySelector('.menu-icon');
+
+      if (menu && menuIcon && !menu.contains(e.target) && !menuIcon.contains(e.target) && menu.classList.contains('active')) {
+        toggleMenu();
+      }
+    });
+
+    // Smooth Scroll for Anchor Links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', (e) => {
+        e.preventDefault();
+        const target = document.querySelector(anchor.getAttribute('href'));
+
+        if (target) {
+          target.scrollIntoView({ behavior: 'smooth' });
+        }
+      });
+    });
+
+    // History Overlay Functionality
+    function openHistory() {
+      const overlay = document.getElementById('historyOverlay');
+      if (overlay) {
+        overlay.classList.add('active');
+        document.body.style.overflow = 'hidden'; // Prevent scrolling
+      }
+    }
+
+    function closeHistory() {
+      const overlay = document.getElementById('historyOverlay');
+      if (overlay) {
+        overlay.classList.remove('active');
+        document.body.style.overflow = ''; // Restore scrolling
+      }
+    }
+
+    // Expose history functions to global scope for onclick attributes
+    window.openHistory = openHistory;
+    window.closeHistory = closeHistory;
+
+    // Carousel Functionality
+    const officeImages = document.querySelectorAll('.office-images img');
+    const thumbnails = document.querySelectorAll('.thumbnail');
+    const prevButton = document.querySelector('.carousel-controls .prev');
+    const nextButton = document.querySelector('.carousel-controls .next');
+    let currentImageIndex = 0;
+    let autoSlideInterval;
+
+    function showImage(index) {
+      if (index === currentImageIndex || officeImages.length === 0) return;
+
+      officeImages[currentImageIndex].classList.remove('active');
+      thumbnails[currentImageIndex].classList.remove('active');
+      currentImageIndex = (index + officeImages.length) % officeImages.length;
+      officeImages[currentImageIndex].classList.add('active');
+      thumbnails[currentImageIndex].classList.add('active');
+    }
+
+    function showNextImage() {
+      showImage(currentImageIndex + 1);
+    }
+
+    function showPrevImage() {
+      showImage(currentImageIndex - 1);
+    }
+
+    function startAutoSlide() {
+      clearInterval(autoSlideInterval);
+      autoSlideInterval = setInterval(showNextImage, 5000);
+    }
+
+    function stopAutoSlide() {
+      clearInterval(autoSlideInterval);
+    }
+
+    if (officeImages.length > 0 && prevButton && nextButton) {
+      startAutoSlide();
+
+      nextButton.addEventListener('click', () => {
+        stopAutoSlide();
+        showNextImage();
+        startAutoSlide();
+      });
+
+      prevButton.addEventListener('click', () => {
+        stopAutoSlide();
+        showPrevImage();
+        startAutoSlide();
+      });
+
+      thumbnails.forEach(thumbnail => {
+        thumbnail.addEventListener('click', () => {
+          stopAutoSlide();
+          const index = parseInt(thumbnail.getAttribute('data-index'));
+
+          if (!isNaN(index)) {
+            showImage(index);
+          }
+          startAutoSlide();
+        });
+      });
+
+      const carousel = document.querySelector('.office-carousel');
+      if (carousel) {
+        carousel.addEventListener('mouseenter', stopAutoSlide);
+        carousel.addEventListener('mouseleave', startAutoSlide);
+      }
+    }
+
+    // Form Submission and Validation
+    const contactForm = document.getElementById('contact-form');
+    if (contactForm) {
+      contactForm.addEventListener('submit', async (e) => {
+        e.preventDefault();
+
+        // Clear previous messages
+        document.querySelectorAll('.form-error').forEach(error => error.style.display = 'none');
+        const successMessage = document.getElementById('form-success');
+        const serverErrorMessage = document.getElementById('form-server-error');
+
+        if (successMessage) successMessage.style.display = 'none';
+        if (serverErrorMessage) serverErrorMessage.style.display = 'none';
+
+        const formData = new FormData(contactForm);
+        const name = formData.get('name')?.trim();
+        const email = formData.get('email')?.trim() || null;
+        const phone = formData.get('phone')?.trim();
+        const area = formData.get('area');
+        const agreeContact = formData.get('agreeContact') === 'on';
+
+        // Validation
+        const nameRegex = /^[A-Za-zÀ-ÿ\s]+$/;
+        const emailRegex = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+        const phoneRegex = /^\(\d{2}\)\s?9\d{4}-\d{4}$/;
+        let isValid = true;
+
+        if (!name || !nameRegex.test(name)) {
+          document.getElementById('name-error').style.display = 'block';
+          isValid = false;
+        }
+
+        if (email && !emailRegex.test(email)) {
+          document.getElementById('email-error').style.display = 'block';
+          isValid = false;
+        }
+
+        if (!phone || !phoneRegex.test(phone)) {
+          document.getElementById('phone-error').style.display = 'block';
+          isValid = false;
+        }
+
+        if (!area) {
+          document.getElementById('area-error').style.display = 'block';
+          isValid = false;
+        }
+
+        if (!agreeContact) {
+          document.getElementById('agree-error').style.display = 'block';
+          isValid = false;
+        }
+
+        if (isValid) {
+          const submitButton = contactForm.querySelector('button[type="submit"]');
+          submitButton.disabled = true;
+          submitButton.textContent = 'Enviando...';
+
+          try {
+            const response = await fetch(API_URL, {
+              method: 'POST',
+              headers: {
+                'Content-Type': 'application/json',
+              },
+              body: JSON.stringify({
+                name,
+                email,
+                phone,
+                area,
+                agreeContact,
+                timestamp: new Date().toISOString()
+              }),
+            });
+
+            if (response.ok) {
+              if (successMessage) {
+                successMessage.textContent = `Obrigado por sua solicitação, ${name}! Nossa equipe entrará em contato em até 24 horas úteis.`;
+                successMessage.setAttribute('role', 'alert');
+                successMessage.style.display = 'block';
+                contactForm.reset();
+
+                // Scroll to the success message
+                successMessage.scrollIntoView({ behavior: 'smooth', block: 'center' });
+
+                // Hide the message after 5 seconds
+                setTimeout(() => {
+                  successMessage.style.display = 'none';
+                }, 5000);
+              }
+            } else {
+              throw new Error(`Erro ao salvar o contato: ${response.status} ${response.statusText}`);
+            }
+          } catch (error) {
+            console.error('Erro detalhado ao enviar formulário:', {
+              message: error.message,
+              stack: error.stack,
+              apiUrl: API_URL,
+              requestBody: { name, email, phone, area, agreeContact }
+            });
+            if (serverErrorMessage) {
+              serverErrorMessage.textContent = `Erro ao enviar o formulário: ${error.message}. Verifique sua conexão ou tente novamente mais tarde.`;
+              serverErrorMessage.style.display = 'block';
+            }
+          } finally {
+            submitButton.disabled = false;
+            submitButton.textContent = 'Solicitar Contato';
+          }
+        }
+      });
+    }
+
+    // Phone Input Formatting
+    const phoneInput = document.getElementById('phone');
+    if (phoneInput) {
+      phoneInput.addEventListener('input', (e) => {
+        let value = e.target.value.replace(/\D/g, '');
+        if (value.length > 11) value = value.slice(0, 11);
+
+        let formatted = '';
+        if (value.length > 0) formatted = `(${value.slice(0, 2)}`;
+        if (value.length >= 3) formatted += `) ${value.slice(2, 3)}`;
+        if (value.length > 3) formatted += `${value.slice(3, 7)}`;
+        if (value.length > 7) formatted += `-${value.slice(7, 11)}`;
+
+        e.target.value = formatted;
+      });
+    }
+
+    // Video Modal
+    function openVideo(youtubeUrl) {
+      const modal = document.getElementById('videoModal');
+      const video = document.getElementById('youtubeVideo');
+
+      if (modal && video) {
+        let embedUrl = youtubeUrl.replace('youtu.be/', 'www.youtube.com/embed/');
+        embedUrl = embedUrl.split('?')[0];
+        video.src = embedUrl + '?autoplay=1';
+        modal.classList.add('active');
+        document.body.style.overflow = 'hidden';
+      }
+    }
+
+    function closeVideo() {
+      const modal = document.getElementById('videoModal');
+      const video = document.getElementById('youtubeVideo');
+
+      if (modal && video) {
+        modal.classList.remove('active');
+        video.src = '';
+        document.body.style.overflow = '';
+      }
+    }
+
+    // Expose video functions to global scope for onclick attributes
+    window.openVideo = openVideo;
+    window.closeVideo = closeVideo;
+
+    // Scroll Animation
+    const sections = document.querySelectorAll('section');
+    const observerOptions = {
+      root: null,
+      rootMargin: '0px',
+      threshold: 0.15
+    };
+
+    const observer = new IntersectionObserver((entries, observer) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, observerOptions);
+
+    sections.forEach(section => {
+      observer.observe(section);
+    });
+  });
+</script>
+</body>
+</html>

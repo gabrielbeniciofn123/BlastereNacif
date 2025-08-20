@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trajetória - Blaster & Nacif</title>
+  <meta name="description" content="Conheça as trajetórias de Dra. Paula Blaster Lopes e Dra. Nágila Nacif Miranda Guimarães, especialistas em advocacia trabalhista e direitos bancários na Blaster & Nacif Sociedade de Advogados.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:wght@400;700&display=swap');
+    :root {
+      --primary-color: #d4a373;
+      --secondary-color: #b88a5c;
+      --text-dark: #1a2526;
+      --font-primary: 'Montserrat', sans-serif;
+      --font-secondary: 'Cinzel', serif;
+      --font-form: 'Segoe UI', Tahoma, sans-serif;
+    }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: var(--font-primary);
+    }
+    .blaster-nacif {
+      font-family: var(--font-secondary);
+      font-weight: 400;
+      text-transform: uppercase;
+    }
+    body {
+      min-height: 100vh;
+      background-color: #ffffff; /* White background */
+      position: relative;
+      overflow-x: hidden;
+    }
+    .profile-section {
+      position: relative;
+      width: 100%;
+      min-height: 100vh; /* Full viewport height */
+      background-size: cover;
+      background-position: center center;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      display: flex;
+      align-items: flex-start;
+      justify-content: flex-end;
+      color: #fff;
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+    }
+    .profile-section::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(to bottom, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.7));
+      z-index: 1;
+    }
+    .profile-section.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .profile-content {
+      position: relative;
+      z-index: 2;
+      padding: clamp(2rem, 5vw, 3rem);
+      max-width: clamp(20rem, 40vw, 30rem);
+      margin-right: clamp(1rem, 5vw, 6rem);
+      margin-top: clamp(3rem, 8vh, 5rem);
+      text-align: left;
+    }
+    .profile-content h1 {
+      font-size: clamp(1.5rem, 3vw, 2rem);
+      font-family: var(--font-secondary);
+      color: #fff;
+      margin-bottom: 0.75rem;
+      text-transform: uppercase;
+      text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+    }
+    .profile-content .position {
+      font-size: clamp(1rem, 2vw, 1.25rem);
+      color: var(--primary-color);
+      font-weight: 600;
+      margin-bottom: 1rem;
+      text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+    }
+    .profile-content .bio-image {
+      width: clamp(11rem, 24vw, 17rem);
+      height: clamp(11rem, 24vw, 17rem);
+      margin-bottom: 1.5rem;
+      border-radius: 30px;
+      overflow: hidden;
+      border: 4px solid var(--primary-color);
+      box-shadow: 0 0 15px rgba(212, 163, 115, 0.5);
+      background: radial-gradient(circle, rgba(212, 163, 115, 0.2) 0%, rgba(255, 255, 255, 0) 70%);
+    }
+    .profile-content .bio-image img {
+      width: calc(100% - 8px);
+      height: calc(100% - 8px);
+      object-fit: cover;
+      border-radius: 26px;
+    }
+    .bio-section {
+      position: relative;
+      width: 100%;
+      padding: clamp(2rem, 5vw, 3rem);
+      background-color: #ffffff; /* White background */
+      text-align: left;
+    }
+    .bio-content {
+      position: relative;
+      z-index: 2;
+      max-width: clamp(20rem, 60vw, 40rem);
+      margin: 0 auto;
+      padding-left: 1rem;
+      border-left: 3px solid var(--primary-color); /* Gold line */
+    }
+    .bio-content h2 {
+      font-size: clamp(1.25rem, 2.5vw, 1.75rem);
+      font-family: var(--font-secondary);
+      color: var(--text-dark);
+      margin-bottom: 1rem;
+    }
+    .bio-content .education {
+      font-size: clamp(0.875rem, 1.5vw, 1rem);
+      color: var(--text-dark);
+      margin-bottom: 1.5rem;
+      line-height: 1.6;
+    }
+    .bio-content .bio {
+      font-size: clamp(0.875rem, 1.5vw, 1rem);
+      color: var(--text-dark);
+      line-height: 1.8;
+    }
+    .divider {
+      width: 100%;
+      height: 3px;
+      background: linear-gradient(to right, var(--primary-color), var(--secondary-color));
+      margin: clamp(1rem, 2vw, 1.5rem) 0;
+      transform-origin: center;
+      opacity: 0;
+      transform: scaleX(0);
+      transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+    }
+    .profile-section.visible .divider {
+      opacity: 1;
+      transform: scaleX(1);
+    }
+    .logo-overlay {
+      position: absolute;
+      top: clamp(1.5rem, 3vw, 2rem);
+      right: clamp(1rem, 3vw, 2rem);
+      width: clamp(6rem, 15vw, 10rem);
+      opacity: 0.4;
+      z-index: 3;
+    }
+    .back-button {
+      position: absolute;
+      top: clamp(1.5rem, 3vw, 2rem);
+      left: clamp(1.5rem, 3vw, 2rem);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.75rem 1.5rem;
+      background-color: var(--primary-color);
+      color: #fff;
+      text-decoration: none;
+      font-size: clamp(0.875rem, 1.5vw, 1rem);
+      font-weight: 600;
+      border-radius: 0.25rem;
+      transition: background-color 0.3s, transform 0.2s;
+      z-index: 3;
+    }
+    .back-button:hover {
+      background-color: var(--secondary-color);
+      transform: translateY(-0.125rem);
+    }
+    .contact-button {
+      position: fixed;
+      bottom: clamp(1.5rem, 3vw, 2rem);
+      right: clamp(1.5rem, 3vw, 2rem);
+      padding: 0.9375rem 1.875rem;
+      background-color: var(--primary-color);
+      color: #fff;
+      text-decoration: none;
+      font-size: clamp(0.875rem, 1.2vw, 1rem);
+      font-weight: 600;
+      border-radius: 0.3125rem;
+      transition: background-color 0.3s, transform 0.2s;
+      z-index: 1000;
+      box-shadow: 0 0.25rem 0.5rem rgba(0, 0, 0, 0.2);
+    }
+    .contact-button:hover {
+      background-color: var(--secondary-color);
+      transform: scale(1.05);
+    }
+    @media (max-width: 1024px) {
+      .profile-section {
+        padding: clamp(2rem, 6vw, 3rem) 5%;
+        background-attachment: scroll;
+        background-size: cover;
+      }
+      .profile-content {
+        max-width: clamp(18rem, 45vw, 28rem);
+        margin-right: clamp(1rem, 4vw, 2rem);
+      }
+      .bio-section {
+        padding: clamp(2rem, 6vw, 3rem) 5%;
+      }
+      .logo-overlay {
+        width: clamp(5rem, 12vw, 8rem);
+      }
+      .profile-content .bio-image {
+        width: clamp(10rem, 22vw, 14rem);
+        height: clamp(10rem, 22vw, 14rem);
+        border-radius: clamp(1.5rem, 3vw, 2.5rem);
+        border: 3px solid var(--primary-color);
+        box-shadow: 0 0 10px rgba(212, 163, 115, 0.5);
+      }
+      .profile-content .bio-image img {
+        width: calc(100% - 6px);
+        height: calc(100% - 6px);
+        border-radius: calc(clamp(1.5rem, 3vw, 2.5rem) - 3px);
+      }
+    }
+    @media (max-width: 768px) {
+      .profile-section {
+        justify-content: center;
+        padding: clamp(2rem, 5vw, 3rem) 3%;
+        background-attachment: scroll;
+        background-size: cover;
+      }
+      .profile-content {
+        max-width: clamp(16rem, 90vw, 24rem);
+        margin-right: 0;
+        margin-top: clamp(2rem, 6vh, 3rem);
+        text-align: center;
+      }
+      .bio-section {
+        padding: clamp(2rem, 5vw, 3rem) 3%;
+      }
+      .bio-content {
+        padding-left: 0.75rem;
+        border-left: 2px solid var(--primary-color);
+      }
+      .profile-content .bio-image {
+        margin-left: auto;
+        margin-right: auto;
+        width: clamp(10rem, 23vw, 14rem); /* Increased size by ~20% from 8.5rem/19vw/12rem */
+        height: clamp(10rem, 23vw, 14rem);
+        border-radius: clamp(1.5rem, 3vw, 2.5rem);
+        border: 3px solid var(--primary-color);
+        box-shadow: 0 0 10px rgba(212, 163, 115, 0.5);
+      }
+      .profile-content .bio-image img {
+        width: calc(100% - 6px);
+        height: calc(100% - 6px);
+        border-radius: calc(clamp(1.5rem, 3vw, 2.5rem) - 3px);
+      }
+      .logo-overlay {
+        width: clamp(4rem, 10vw, 6rem);
+        top: clamp(1rem, 2vw, 1.5rem);
+        right: clamp(1rem, 2vw, 1.5rem);
+      }
+      .back-button {
+        font-size: clamp(0.75rem, 1.2vw, 0.875rem);
+        padding: 0.5rem 1rem;
+      }
+      .contact-button {
+        font-size: clamp(0.75rem, 1.2vw, 0.875rem);
+        padding: 0.75rem 1.25rem;
+      }
+    }
+    @media (max-width: 480px) {
+      .profile-content {
+        padding: clamp(1rem, 3vw, 1.5rem);
+        max-width: clamp(14rem, 95vw, 20rem);
+      }
+      .bio-section {
+        padding: clamp(1rem, 3vw, 1.5rem);
+      }
+      .bio-content {
+        padding-left: 0.5rem;
+        border-left: 2px solid var(--primary-color);
+      }
+      .profile-content h1 {
+        font-size: clamp(1.25rem, 3vw, 1.75rem);
+      }
+      .profile-content .position {
+        font-size: clamp(0.875rem, 1.8vw, 1rem);
+      }
+      .profile-content .bio-image {
+        width: clamp(8.5rem, 20vw, 13rem); /* Increased size by ~20% from 7rem/17vw/11rem */
+        height: clamp(8.5rem, 20vw, 13rem);
+        border-radius: clamp(1rem, 2vw, 1.5rem);
+        border: 2px solid var(--primary-color);
+        box-shadow: 0 0 8px rgba(212, 163, 115, 0.5);
+      }
+      .profile-content .bio-image img {
+        width: calc(100% - 4px);
+        height: calc(100% - 4px);
+        border-radius: calc(clamp(1rem, 2vw, 1.5rem) - 2px);
+      }
+      .logo-overlay {
+        width: clamp(3rem, 8vw, 5rem);
+      }
+    }
+    @media (max-width: 360px) {
+      .profile-content {
+        max-width: clamp(12rem, 95vw, 18rem);
+      }
+      .bio-section {
+        max-width: clamp(12rem, 95vw, 18rem);
+      }
+      .logo-overlay {
+        width: clamp(2.5rem, 7vw, 4rem);
+      }
+    }
+  </style>
+</head>
+<body>
+  <a href="javascript:history.back()" class="back-button" aria-label="Voltar para a página anterior">
+    <i class="fas fa-arrow-left"></i> Voltar
+  </a>
+  
+  <section class="profile-section" id="profile-section">
+    <img src="assets/logo.png" alt="Blaster & Nacif Logo" class="logo-overlay" loading="lazy">
+    <div class="profile-content">
+      <h1 id="profile-name"></h1>
+      <p class="position" id="profile-position"></p>
+      <div class="divider"></div>
+      <div class="bio-image">
+        <img id="profile-image" alt="">
+      </div>
+    </div>
+  </section>
+  <section class="bio-section" id="bio-section">
+    <div class="bio-content">
+      <h2 id="profile-subtitle"></h2>
+      <p class="education" id="profile-education"></p>
+      <div class="bio" id="profile-bio"></div>
+    </div>
+  </section>
+  <a href="https://w.app/rvd1bo" class="contact-button" target="_blank" aria-label="Fale conosco pelo WhatsApp">Fale Conosco Agora <i class="fab fa-whatsapp"></i></a>
+   
+  <script>
+    const profiles = {
+      paula: {
+        name: "Dra. Paula Blaster Lopes",
+        position: "Sócio-Administrador",
+        education: "",
+        subtitle: "A Jornada da Dra. Paula Blaster - Do desconforto silencioso à missão inegociável por justiça.",
+        bio: [
+          "Dra. Paula Blaster nasceu em uma família muito simples. Cresceu vendo os seus pais trabalharem duro, suportando humilhações caladas e abusos normalizados, como tantos trabalhadores brasileiros fazem todos os dias.",
+          "Ainda criança, foi marcada por uma virada inesperada: a mãe ganhou uma Ação Trabalhista que mudou o rumo de suas vidas. Ali, Paula viu o Direito não como uma ferramenta de transformação real — algo capaz de devolver dignidade a quem havia sido invisibilizado por tanto tempo.",
+          "Determinada, escolheu a advocacia como caminho. Ingressou no curso de Direito com sede de justiça. Mas, no início da carreira, por razões financeiras, aceitou o desafio de advogar para três grandes instituições bancárias.",
+          "Durante esse período, conheceu de perto os bastidores frios e gananciosos com que as decisões eram tomadas. Viu como números eram mais importantes que pessoas. Como adoecimentos eram ignorados. E como cada estratégia era feita para silenciar, desmobilizar e desgastar quem só queria reparação.",
+          "O desconforto começou a crescer. Não era apenas um conflito ético — era um reencontro com a dor de sua mãe, revivida em outras mulheres, outros homens, outros trabalhadores invisíveis.",
+          "O basta veio como vem para quem carrega propósito: de forma clara, firme e inegociável.",
+          "Paula decidiu que sua trajetória não seria construída em favor de estruturas que violentam em silêncio. Seria construída para defender aqueles que mais precisam.",
+          "Desde então, dedica-se exclusivamente à advocacia trabalhista voltada à proteção de bancários. Tornou-se referência técnica nacional no setor, conduzindo com excelência centenas de ações estratégicas — mas nunca deixando de lado o que a move desde o início: a coragem de lutar por quem foi calado.",
+          "Hoje, ao lado da amiga de infância Dra. Nágila, forma o coração do escritório BLASTER & NACIF. Um espaço onde a justiça é feita com técnica, mas também com memória, empatia e verdade.",
+          "“Eu comecei no Direito por justiça. Tentei por um tempo advogar onde havia estabilidade… Mas minha alma me levou de volta à trincheira de onde nunca devia ter saído: a defesa dos que precisam ser vistos.”"
+        ],
+        image: "assets/paula-imag.jpg",
+        alt: "Dra. Paula Blaster Lopes"
+      },
+      nagila: {
+        name: "Dra. Nágila Nacif Miranda Guimarães",
+        position: "Sócio-Administrador",
+        education: "Especialista em Direito Trabalhista Bancário | Mais de 15 anos de atuação na área",
+        subtitle: "A Jornada da Dra. Nágila – Da agência bancária ao tribunal, com a amiga de infância ao lado.",
+        bio: [
+          "Durante anos, Nágila viveu a realidade de milhares de bancários. Trabalhava em agências, lidava com metas sufocantes, pressão psicológica, realizava horas extras, mal podia almoçar, recebia menos que seus pares e tinha pouco reconhecimento. Era dedicada, comprometida… e silenciosamente exausta. Não tinha tempo para os filhos pequenos e nem para o marido, pois respirava a instituição financeira.",
+          "Até que, num dia comum, o impensável aconteceu: foi assaltada à mão armada dentro da agência. O medo congelou o corpo. A ameaça foi real, o trauma foi profundo — físico, emocional e invisível. Mas o que mais doeu foi o descaso. O banco seguiu. Ela, não.",
+          "Ainda assim, tentou seguir como se nada tivesse acontecido. Mas o corpo falava, a mente gritava. E o coração sabia: algo estava muito errado.",
+          "Nesse momento difícil, ela reencontrou a amiga de infância: Paula Blaster. Dra. Paula já era advogada e havia se especializada justamente em defender trabalhadores de bancos. Foi ela quem entrou com a Ação Trabalhista da Nágila, amparando a amiga com o conhecimento jurídico que transforma dor em justiça.",
+          "Aquele processo não foi só um pedido de reparação — foi um ponto de virada. Ali, Nágila decidiu: não queria mais ser vítima do sistema. Queria ser voz ativa na mudança. E, ao lado da amiga de infância, traçou um novo caminho: o da advocacia.",
+          "Cada bancário que procurava ajuda era um espelho da história dela. E ela não esqueceu: o que sentiu no dia do assalto, no abandono, no silêncio.",
+          "Com Paula ao lado, uniram suas histórias, sua dor e sua técnica. Nasceu o escritório BLASTER & NACIF — criado por quem viveu o sistema bancário na pele. Não para julgar, mas para lutar.",
+          "Desde então, enfrentaram instituições poderosas, causas complexas, resistências. Mas com cada vitória, algo maior se reafirma: a missão é verdadeira. A dor virou propósito.",
+          "Hoje, Dra. Nágila é referência nacional em Direito Trabalhista para bancários. E o melhor? Está exatamente onde deveria estar: ajudando pessoas como ela, ao lado de quem acreditou nela desde o começo.",
+          "Ela conhece os dois lados. E é exatamente por isso que fala com propriedade, sensibilidade e firmeza.",
+          "Nágila não é apenas uma advogada. É alguém que cruzou a dor, foi ao fundo, se reconstruiu… e voltou para estender a mão.",
+          "Hoje, ela e Paula lideram um escritório com de êxito. Oferecem não só estratégia jurídica, mas acolhimento, verdade e resultado.",
+          "Porque a luta delas nasceu da vida real. E é por isso que a justiça que entregam é tão verdadeira."
+        ],
+        image: "assets/nagilafotoinfos.jpg",
+        alt: "Dra. Nágila Nacif Miranda Guimarães"
+      }
+    };
+    const urlParams = new URLSearchParams(window.location.search);
+    const memberName = urlParams.get('name')?.toLowerCase();
+    const profile = profiles[memberName] || profiles['paula'];
+    const profileSection = document.getElementById('profile-section');
+    const bioSection = document.getElementById('bio-section');
+    profileSection.style.backgroundImage = `url('${profile.image}')`;
+    document.getElementById('profile-name').textContent = profile.name;
+    document.getElementById('profile-position').textContent = profile.position;
+    document.getElementById('profile-education').textContent = profile.education;
+    document.getElementById('profile-subtitle').textContent = profile.subtitle;
+    const bioContainer = document.getElementById('profile-bio');
+    bioContainer.innerHTML = profile.bio.map(paragraph => `<p class="bio">${paragraph}</p>`).join('');
+    document.getElementById('profile-image').src = profile.image;
+    document.getElementById('profile-image').alt = profile.alt;
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { root: null, rootMargin: '0px', threshold: 0.15 });
+    observer.observe(profileSection);
+    observer.observe(bioSection);
+  </script>
+</body>
+</html>
